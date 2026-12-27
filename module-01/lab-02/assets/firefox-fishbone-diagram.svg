@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1850" height="870" viewBox="0 0 1850 870" role="img" aria-labelledby="title desc">
+<title id="title">Діаграма Ішікави: помилка оплати у Firefox</title>
+<desc id="desc">Шість категорій можливих причин: люди, процеси, інструменти, дані, середовище та вимоги. Причини є гіпотезами.</desc>
+<rect width="1850" height="870" fill="#ffffff"/>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L9,4.5 L0,9 Z" fill="#283d52"/></marker></defs>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<line x1="45" y1="435" x2="1472" y2="435" stroke="#283d52" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="292" y1="105" x2="446" y2="435" stroke="#283d52" stroke-width="3.8" stroke-linecap="round"/>
+<text x="48" y="55" font-size="29" fill="#214c70" font-weight="700" text-anchor="start">
+<tspan x="48" dy="0">People / Люди</tspan>
+</text>
+<line x1="48" y1="215" x2="343.33" y2="215" stroke="#546b7b" stroke-width="2.8" stroke-linecap="round"/>
+<text x="51" y="170" font-size="25" fill="#202b35" font-weight="400" text-anchor="start">
+<tspan x="51" dy="0">Недостатній досвід</tspan>
+<tspan x="51" dy="29">тестування Firefox</tspan>
+</text>
+<line x1="48" y1="345" x2="404.0" y2="345" stroke="#546b7b" stroke-width="2.8" stroke-linecap="round"/>
+<text x="51" y="300" font-size="25" fill="#202b35" font-weight="400" text-anchor="start">
+<tspan x="51" dy="0">Не враховано відмінності</tspan>
+<tspan x="51" dy="29">між браузерами</tspan>
+</text>
+<line x1="747" y1="105" x2="901" y2="435" stroke="#283d52" stroke-width="3.8" stroke-linecap="round"/>
+<text x="503" y="55" font-size="29" fill="#214c70" font-weight="700" text-anchor="start">
+<tspan x="503" dy="0">Process / Процеси</tspan>
+</text>
+<line x1="503" y1="215" x2="798.33" y2="215" stroke="#546b7b" stroke-width="2.8" stroke-linecap="round"/>
+<text x="506" y="170" font-size="25" fill="#202b35" font-weight="400" text-anchor="start">
+<tspan x="506" dy="0">Неповне регресійне</tspan>
+<tspan x="506" dy="29">тестування до релізу</tspan>
+</text>
+<line x1="503" y1="345" x2="859.0" y2="345" stroke="#546b7b" stroke-width="2.8" stroke-linecap="round"/>
+<text x="506" y="300" font-size="25" fill="#202b35" font-weight="400" text-anchor="start">
+<tspan x="506" dy="0">Оплату не перевірено</tspan>
+<tspan x="506" dy="29">в усіх браузерах</tspan>
+</text>
+<line x1="1202" y1="105" x2="1356" y2="435" stroke="#283d52" stroke-width="3.8" stroke-linecap="round"/>
+<text x="958" y="55" font-size="29" fill="#214c70" font-weight="700" text-anchor="start">
+<tspan x="958" dy="0">Tools / Інструменти</tspan>
+</text>
+<line x1="958" y1="215" x2="1253.33" y2="215" stroke="#546b7b" stroke-width="2.8" stroke-linecap="round"/>
+<text x="961" y="170" font-size="25" fill="#202b35" font-weight="400" text-anchor="start">
+<tspan x="961" dy="0">Автотести працюють</tspan>
+<tspan x="961" dy="29">лише для Chrome</tspan>
+</text>
+<line x1="958" y1="345" x2="1314.0" y2="345" stroke="#546b7b" stroke-width="2.8" stroke-linecap="round"/>
+<text x="961" y="300" font-size="25" fill="#202b35" font-weight="400" text-anchor="start">
+<tspan x="961" dy="0">Недостатнє логування</tspan>
+<tspan x="961" dy="29">помилок оплати</tspan>
+</text>
+<line x1="292" y1="765" x2="446" y2="435" stroke="#283d52" stroke-width="3.8" stroke-linecap="round"/>
+<text x="48" y="818" font-size="29" fill="#214c70" font-weight="700" text-anchor="start">
+<tspan x="48" dy="0">Data / Дані</tspan>
+</text>
+<line x1="48" y1="546" x2="394.2" y2="546" stroke="#546b7b" stroke-width="2.8" stroke-linecap="round"/>
+<text x="51" y="501" font-size="25" fill="#202b35" font-weight="400" text-anchor="start">
+<tspan x="51" dy="0">Обмежений набір</tspan>
+<tspan x="51" dy="29">платіжних тестових даних</tspan>
+</text>
+<line x1="48" y1="680" x2="331.67" y2="680" stroke="#546b7b" stroke-width="2.8" stroke-linecap="round"/>
+<text x="51" y="635" font-size="25" fill="#202b35" font-weight="400" text-anchor="start">
+<tspan x="51" dy="0">Не охоплено різні</tspan>
+<tspan x="51" dy="29">платіжні сценарії</tspan>
+</text>
+<line x1="747" y1="765" x2="901" y2="435" stroke="#283d52" stroke-width="3.8" stroke-linecap="round"/>
+<text x="503" y="818" font-size="29" fill="#214c70" font-weight="700" text-anchor="start">
+<tspan x="503" dy="0">Environment / Середовище</tspan>
+</text>
+<line x1="503" y1="546" x2="849.2" y2="546" stroke="#546b7b" stroke-width="2.8" stroke-linecap="round"/>
+<text x="506" y="501" font-size="25" fill="#202b35" font-weight="400" text-anchor="start">
+<tspan x="506" dy="0">Відмінності рушіїв</tspan>
+<tspan x="506" dy="29">та налаштувань браузерів</tspan>
+</text>
+<line x1="503" y1="680" x2="786.67" y2="680" stroke="#546b7b" stroke-width="2.8" stroke-linecap="round"/>
+<text x="506" y="635" font-size="25" fill="#202b35" font-weight="400" text-anchor="start">
+<tspan x="506" dy="0">Різні тестове та</tspan>
+<tspan x="506" dy="29">робоче середовища</tspan>
+</text>
+<line x1="1202" y1="765" x2="1356" y2="435" stroke="#283d52" stroke-width="3.8" stroke-linecap="round"/>
+<text x="958" y="818" font-size="29" fill="#214c70" font-weight="700" text-anchor="start">
+<tspan x="958" dy="0">Requirements / Вимоги</tspan>
+</text>
+<line x1="958" y1="546" x2="1304.2" y2="546" stroke="#546b7b" stroke-width="2.8" stroke-linecap="round"/>
+<text x="961" y="501" font-size="25" fill="#202b35" font-weight="400" text-anchor="start">
+<tspan x="961" dy="0">Не визначено підтримувані</tspan>
+<tspan x="961" dy="29">версії браузерів</tspan>
+</text>
+<line x1="958" y1="680" x2="1241.67" y2="680" stroke="#546b7b" stroke-width="2.8" stroke-linecap="round"/>
+<text x="961" y="635" font-size="25" fill="#202b35" font-weight="400" text-anchor="start">
+<tspan x="961" dy="0">Немає критеріїв</tspan>
+<tspan x="961" dy="29">готовності оплати</tspan>
+</text>
+<rect x="1491" y="337" width="329" height="196" rx="12" fill="#eff4f8" stroke="#283d52" stroke-width="3.2"/>
+<text x="1655.5" y="377" font-size="28" fill="#202b35" font-weight="700" text-anchor="middle">
+<tspan x="1655.5" dy="0">Помилка оброблення</tspan>
+<tspan x="1655.5" dy="33">платежу у Firefox</tspan>
+</text>
+<line x1="1520" y1="430" x2="1791" y2="430" stroke="#b4c4d1" stroke-width="1.5" stroke-linecap="round"/>
+<text x="1655.5" y="467" font-size="25" fill="#334a5f" font-weight="400" text-anchor="middle">
+<tspan x="1655.5" dy="0">Payment could not</tspan>
+<tspan x="1655.5" dy="31">be processed.</tspan>
+</text>
+</g>
+</svg>
